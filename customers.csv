@@ -1,0 +1,11 @@
+CustomerID,Age,Gender,AnnualIncome,SpendingScore
+1,22,Female,25000,80
+2,35,Male,45000,50
+3,28,Female,30000,70
+4,50,Male,70000,30
+5,40,Female,60000,60
+6,29,Male,35000,75
+7,31,Female,48000,65
+8,45,Male,80000,20
+9,26,Female,27000,85
+10,38,Male,55000,55
